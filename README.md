@@ -8,6 +8,7 @@ Java Backend Developer | Spring Boot | Microservices | Generative Al | Redis | D
 * 🌍  I'm based in India
 * 🖥️  See my portfolio at [My Portfolio](http://bharatgrover85.github.io/JavaDev/)
 * ✉️  You can contact me at [bharat82953@gmail.com](mailto:bharat82953@gmail.com)
+* ⌲   You Can Directly msg me at [Telegram](https://web.t.me/BharatGroverYt)
 * 🧠  I'm currently learning Java Backend Development
 
 <p align="left">
